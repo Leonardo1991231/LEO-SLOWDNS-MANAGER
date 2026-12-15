@@ -1,0 +1,6 @@
+# Nunca subir claves, configuración real ni binarios locales
+*.key
+*.pub
+slowdns.env
+dnstt-server
+*.log
